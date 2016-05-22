@@ -17,7 +17,7 @@ SpanAnalyzer has resource (.xrc) files that must be present for the application 
 ## Application Files
 
 ### Config
-SpanAnalyzer configuration settings are stored in a single file, which is stored in the application directory. This may not work well for a multi-user environment, but is the most simple method for now.
+SpanAnalyzer configuration settings are stored in a single file in the application directory. This may not work well for a multi-user environment, but is the most simple method for now.
 
 If this file is not present on startup, a new one will be created.
 
