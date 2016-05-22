@@ -25,3 +25,6 @@ If this file is not present on startup, a new one will be created.
 SpanAnalyzer stores data that is not document related and can be used whenever the application is running. The data file is in the application directory by default, but can be changed in the application config settings.
 
 If this file is not present on startup, a new one will be created.
+
+### Documents
+Like many other applications - SpanAnalyzer has it's own document file type. This allows the user to create/save document files for the many span analysis projects they work on.
