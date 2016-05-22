@@ -8,7 +8,7 @@ The official build system is [Code::Blocks](http://codeblocks.org/). It's a cros
 
 ## Contributing Code
 * Base from the 'develop' branch
-* Markup and add code following the [google c++ guidelines](https://google.github.io/styleguide/cppguide.html)
+* Markup and add code following the [Google C++ Guidelines](https://google.github.io/styleguide/cppguide.html)
 * Use *nix line endings for consistency
 * Submit a pull request! Try to limit to one feature to compartmentalize and keep things easy to understand.
 * Feel free to contact developer(s) with questions or remarks
