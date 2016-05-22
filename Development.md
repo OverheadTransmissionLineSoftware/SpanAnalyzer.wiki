@@ -1,4 +1,3 @@
-# Contributing!
 This is GitHub, so the invitation is always open to those who want to get involved!
 
 ## Build Tools
