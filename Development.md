@@ -1,8 +1,7 @@
 This is GitHub, so the invitation is always open to those who want to get involved!
 
 ## Build Tools
-The official build system is based on Code::Blocks IDE. See:
-http://codeblocks.org/
+The official build system is based on [Code::Blocks](http://codeblocks.org/) IDE.
 
 That being said, future efforts will be made to support Visual Studio 2013 Community Edition to cater to Windows developers.
 
