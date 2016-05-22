@@ -1,3 +1,3 @@
 Welcome to the SpanAnalyzer wiki!
 
-###[Getting Started](Getting-Started)
+[Getting Started](Getting-Started)
