@@ -12,7 +12,7 @@ You'll need:
 
 ## Contributing Code
 * Base from the 'develop' branch
-* Markup code and add features following the [google c++ guidelines](https://google.github.io/styleguide/cppguide.html)
+* Markup and add code following the [google c++ guidelines](https://google.github.io/styleguide/cppguide.html)
 * Use *nix line endings for consistency
 * Submit a pull request! Try to limit to one feature to compartmentalize and keep things easy to understand.
 * Feel free to contact developer(s) with questions or remarks
