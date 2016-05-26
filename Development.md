@@ -6,6 +6,9 @@ The official build system is [Code::Blocks](http://codeblocks.org/). It's a cros
 * IDE (Code::Blocks or Visual Studio 2013)
 * Git
 
+## Build Setup
+See the README file in the build subdirectory for details.
+
 ## Documentation
 All of the source code is documented using [Doxygen](http://doxygen.org). HTML pages can be generated to help view the code (classes, structs, functions, header files, etc) rather than traversing each individual source file.
 
