@@ -1,16 +1,10 @@
 ## Download
 
-Pre-built images will be made available in the future on the following platforms:
-* Linux
+Pre-built images are available on the following platforms:
+* Linux (Ubuntu 16.04)
 * Windows
 
 ## Dependencies
-
-### External Libraries
-SpanAnalyzer will either be statically or dynamically to the wxWidgets libraries. If dynamically linked, the wxWidgets libraries will also have to be present on the system.
-
-Other than wxWidgets libraries, there are no other library or package dependencies to mess up your system!
-
 ### Resource Files
 SpanAnalyzer has resource (.xrc) files that must be present for the application to run. These include the forms and images that are loaded at runtime. These resources must be stored in the 'res' subdirectory of the application directory.
 
