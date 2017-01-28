@@ -4,10 +4,6 @@ Pre-built images are available on the following platforms:
 * Linux (Ubuntu 16.04)
 * Windows
 
-## Dependencies
-### Resource Files
-SpanAnalyzer has resource (.xrc) files that must be present for the application to run. These include the forms and images that are loaded at runtime. These resources must be stored in the 'res' subdirectory of the application directory.
-
 ## Application Files
 
 ### Config
