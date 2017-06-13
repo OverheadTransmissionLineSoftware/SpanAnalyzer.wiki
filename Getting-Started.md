@@ -7,12 +7,16 @@ Pre-built images are available on the following platforms:
 ## Application Files
 
 ### Config
-SpanAnalyzer configuration settings are stored in a single file in the application directory. This may not work well for a multi-user environment, but is the most simple method for now.
+SpanAnalyzer configuration settings are stored in a file. The defaults are:
+  - Linux: `/home/$USER/.config/OTLS/SpanAnalyzer/spananalyzer.conf`
+  - Windows: `%AppData%\OTLS\SpanAnalyzer\spananalyzer.conf`
 
 If this file is not present on startup, a new one will be created.
 
 ### Data
-SpanAnalyzer stores data that is not document related and can be used whenever the application is running. The data file is in the application directory by default, but can be changed in the application config settings.
+SpanAnalyzer stores data that is not document related and can be used whenever the application is running. The data file is in the default user location, but can be changed in the application config settings.
+  - Linux: `/home/$USER/.config/OTLS/SpanAnalyzer/appdata.xml`
+  - Windows: `%AppData%\OTLS\SpanAnalyzer\appdata.xml`
 
 If this file is not present on startup, a new one will be created.
 
