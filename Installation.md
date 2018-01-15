@@ -1,7 +1,7 @@
 ## Download
 SpanAnalyzer can be downloaded from the [releases](https://github.com/OverheadTransmissionLineSoftware/SpanAnalyzer/releases) page. There are packages for each platform.
-* Linux - SpanAnalyzer-<version>-.tar.gz
-* Windows - SpanAnalyzer-<version>.zip
+* Linux - SpanAnalyzer-[version]-.tar.gz
+* Windows - SpanAnalyzer-[version].zip
 
 Go to the Downloads folder to view the compressed folder.
 
